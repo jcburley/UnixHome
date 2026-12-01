@@ -7,6 +7,13 @@ My $HOME directory for Unixy OSes
 
 ### Mac OS X
 
+#### Name Your Mac
+
+If the system is under your control, make sure system name (as returned by `hostname`) is as desired for `.emacs.d/systems/`:
+  - `sudo scutil --set HostName xxx`
+  - `sudo scutil --set LocalHostName xxx`
+  - `sudo scutil --set ComputerName xxx`
+ 
 #### Establish your login shell
 
 These instructions tend to assume Bash, so (if necessary) `chsh -s /bin/bash` and login a new shell to use going forward.
@@ -61,13 +68,6 @@ brew install coreutils findutils gnu-tar gsed gnutls gnu-indent gnu-getopt gawk 
 
 Per the output of `brew`, to have various commands such as `tar` (not only when prefixed with `g`, e.g. `gtar`) run GNU versions instead of native ones, edit `~/.profile` to specify e.g. `PATH="/usr/local/opt/gnu-tar/libexec/gnubin:$PATH"`.
 
-#### Name Your Mac
-
-If the system is under your control, make sure system name (as returned by `hostname`) is as desired for `.emacs.d/systems/`:
-  - `sudo scutil --set HostName xxx`
-  - `sudo scutil --set LocalHostName xxx`
-  - `sudo scutil --set ComputerName xxx`
- 
 ### Windows
 
 - Install Git from e.g.: https://git-scm.com/downloads/win
