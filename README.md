@@ -75,6 +75,7 @@ cat <<<EOF >> ~/.bash_profile
 for gnubin in /opt/homebrew/opt/*/libexec/gnubin; do
     PATH="${gnubin}:${PATH}"
 done
+EOF
 ```
 
 ### Windows
