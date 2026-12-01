@@ -61,7 +61,7 @@ Once the installation completes, you must add Homebrew to your shell environment
 #### Install GNU stuff
 
 ```sh
-brew install coreutils findutils gnu-tar gsed gnutls gnu-indent gnu-getopt gawk grep bash-completion zsh-completion emacs
+brew install -y coreutils findutils gnu-tar gsed gnutls gnu-indent gnu-getopt gawk grep bash-completion zsh-completion emacs
 ```
 
 **NOTE:** This seems to take awhile before the new Emacs is actually invoked (try `emacs --version`). Maybe try `hash -r` first, or log in a new terminal and try it there.
