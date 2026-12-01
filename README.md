@@ -28,10 +28,10 @@ Once the installation completes, you must add Homebrew to your shell environment
    
    ```bash
    # For Bash users:
-   echo 'eval "\$(/opt/homebrew/bin/brew shellenv)"' >> ~/.bash_profile
+   echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> ~/.bash_profile
 
    # For Zsh users (macOS default):
-   echo 'eval "\$(/opt/homebrew/bin/brew shellenv)"' >> ~/.zprofile
+   echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> ~/.zprofile
    ```
 
 2. **Apply the changes immediately:** Load the environment into your active terminal session without needing to restart it:
