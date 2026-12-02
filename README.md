@@ -69,11 +69,11 @@ brew install -y coreutils findutils gnu-tar gsed gnutls gnu-indent gnu-getopt ga
 Per the output of `brew`, to have various commands such as `tar` (not only when prefixed with `g`, e.g. `gtar`) run GNU versions instead of native ones, edit `~/.profile` to specify e.g. `PATH="/usr/local/opt/gnu-tar/libexec/gnubin:$PATH"`. E.g. to get all the Homebrew-installed GNU commands instead of any native versions, run this (for Bash; adapt for zsh):
 
 ```bash
-cat <<<EOF >> ~/.bash_profile
+cat <<EOF >> ~/.bash_profile
 
 # Use gnubin commands in favor of native system versions.                                                                                                                                                                       
 for gnubin in /opt/homebrew/opt/*/libexec/gnubin; do
-    PATH="${gnubin}:${PATH}"
+    PATH="\${gnubin}:\${PATH}"
 done
 EOF
 ```
